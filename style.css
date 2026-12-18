@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Playwrite+NZ+Guides&display=swap');
+
+:root {
+    --amarelo: rgb(191, 148, 4);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Arimo", sans-serif;
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    font-family: "Playwrite NZ Guides", sans-serif;
+    position: relative;
+    text-align: center;
+    font-size: 3.25124em;
+    color: var(--amarelo);
+}
+
+
+form {
+    position: relative;
+    margin: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 5px;
+    overflow: hidden;
+    z-index: 0;
+}
+
+form::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(90deg, var(--amarelo) 0%, rgba(217, 11, 128, 1) 50%);
+    animation: spin 3s linear infinite;
+}
+
+form::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 4px;
+    background-color: black;
+    border-radius: 3px;
+}
+
+form * {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+input {
+    margin-left: 10px;
+    position: relative;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    outline: none;
+    color: white;
+    transition: border-color 0.3s;
+}
+
+input:focus, input:valid {
+    border-bottom-color: var(--amarelo);
+}
+
+input[type="radio"] {
+    accent-color: var(--amarelo);
+}
+
+input[type="checkbox"] {
+    accent-color: var(--amarelo);
+}
+
+input::placeholder {
+    color: rgba(189, 145, 1, 0.603);
+}
+
+input[type="date"] {
+    color: rgba(189, 145, 1, 0.603);
+}
+
+form button {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: var(--amarelo);
+    color: black;
+}

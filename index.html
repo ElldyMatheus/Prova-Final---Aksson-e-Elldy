@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Imburi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Inscrição no Workshop do Imburi</h1>
+    
+    <form>
+        <div id="form-container"></div>
+        <label for="name">Nome completo:<input type="text" id="name" name="name" required placeholder="Fulano de Tal"></label>
+        <p id="erroName"></p>
+        <label for="email">Email:<input type="email" id="email" name="email" required placeholder="fulano6767@aura.com"></label>
+        <p id="erroEmail"></p>
+        <label for="telefone">Telefone:<input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required></label>
+        <p id="erroTelefone"></p>
+        <label for="data">Data de nascimento:<input type="date" id="data" name="data" required></label>
+        <p id="erroData"></p>
+        <fieldset>
+            <legend>Tamanho da camiseta:</legend>
+            <label><input type="radio" name="tamanho" value="p" required> P</label>
+            <label><input type="radio" name="tamanho" value="m" required> M</label>
+            <label><input type="radio" name="tamanho" value="g" required> G</label>
+            <label><input type="radio" name="tamanho" value="gg" required> GG</label>
+        </fieldset>
+        <label><input type="checkbox" id="termos" name="termos" required> Aceito os termos e condições</label>
+        <button type="submit">Enviar</button>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
